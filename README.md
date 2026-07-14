@@ -79,7 +79,7 @@ Example:
 Total Sales = 
 SUM('Sales Data'[Sales Amount])
 
-Receivables Ageing
+## Receivables Ageing
 Outstanding invoices were categorized into ageing buckets:
 - 0–30 Days
 - 31–60 Days
@@ -87,10 +87,10 @@ Outstanding invoices were categorized into ageing buckets:
 - 90+ Days
 This enables users to identify overdue receivables and monitor outstanding payment exposure.
 
-Customer Drill-Through Analysis
+## Customer Drill-Through Analysis
 - The dashboard includes a dedicated customer detail page that allows users to drill through from summary visuals and analyze customer-level sales performance.
 
-Tools & Technologies
+## Tools & Technologies
 - Power BI
 - Microsoft Excel
 - Power Query
@@ -99,14 +99,14 @@ Tools & Technologies
 - Data Cleaning
 - KPI Reporting
 
-Key Insights
+## Key Insights
 - Total sales of ₹13.47 lakh were significantly below the ₹59 lakh sales target.
 - Pune recorded the highest sales contribution among the analyzed cities.
 - February showed the strongest monthly sales performance.
 - Receivables are distributed across all ageing buckets, including significant outstanding amounts beyond 90 days.
 - The dashboard highlights a substantial negative target variance requiring performance investigation.
 
-Repository Structure
+## Repository Structure
 ├── Dataset/
 │   └── Sales_Data.xlsx
 ├── Power BI Dashboard/
@@ -116,6 +116,6 @@ Repository Structure
 │   └── Customer_Detail.png
 └── README.md
 
-Author
+## Author
 Nikheel Patil
 Aspiring Data Analyst | SQL | Excel | Power BI | Python
