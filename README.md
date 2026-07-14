@@ -107,15 +107,25 @@ This enables users to identify overdue receivables and monitor outstanding payme
 - The dashboard highlights a substantial negative target variance requiring performance investigation.
 
 ## Repository Structure
+
+```text
+Sales-Performance-Target-Analysis-Dashboard/
+│
 ├── Dataset/
 │   └── Sales_Data.xlsx
+│
 ├── Power BI Dashboard/
 │   └── Sales_Performance_Target_Analysis.pbix
+│
 ├── Screenshots/
 │   ├── Sales_Receivables_Dashboard.png
 │   └── Customer_Detail.png
+│
 └── README.md
+```
 
 ## Author
-Nikheel Patil
+
+**Nikheel Patil**
+
 Aspiring Data Analyst | SQL | Excel | Power BI | Python
